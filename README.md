@@ -2,7 +2,7 @@
 
 **Full-stack developer**
 
-I build web apps in TypeScript, from React and Next.js interfaces to Node.js APIs backed by PostgreSQL. For BeforeHi, I connected a Telegram Mini App and Even G2 smart glasses so you can save a speaker's contact card on the glasses and open it later on your phone. [Try the BeforeHi demo ↗](https://github.com/d3affy/conference-contacts-g2#try-the-networking-demo)
+I build web apps in TypeScript, from React and Next.js interfaces to Node.js APIs backed by PostgreSQL.
 
 I also write Solidity contracts for milestone payments, lending, and token rewards. I test them with Foundry and Hardhat.
 
@@ -26,7 +26,7 @@ A Node.js indexer turns confirmed contract events into the agreement's activity 
 
 | Project | Try it locally |
 | --- | --- |
-| [BeforeHi](https://github.com/d3affy/conference-contacts-g2) · TypeScript | Explore a fictional conference in the Even G2 simulator, save a speaker's card, and draft a Telegram follow-up. |
+| [BeforeHi](https://github.com/d3affy/conference-contacts-g2) · TypeScript | Explore a fictional conference in the Even G2 simulator, save a speaker's card, and draft a Telegram follow-up. [Try the demo ↗](https://github.com/d3affy/conference-contacts-g2#try-the-networking-demo) |
 | [Laboria Escrow](https://github.com/d3affy/laboria-escrow) · Solidity | Run the earlier ERC-20 escrow contracts in Foundry and trace a two-milestone agreement from deposit to payout. |
 | [WhaleHunt Microstructure Simulator](https://github.com/d3affy/whalehunt-microstructure-simulator) · Rust | Replay a three-share limit order and inspect the two trades that filled it. |
 
