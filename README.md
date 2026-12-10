@@ -18,10 +18,11 @@ I build web interfaces and the APIs and databases behind them. I also write and 
 
 ## 🚀 Featured projects
 
-<p>
-  <a href="assets/laboria-practice.gif"><img src="assets/laboria-milestones.webp" width="366" alt="Watch a Laboria practice payout. One milestone is paid and the second delivery is in review."></a>
-  <a href="https://youtu.be/8izlhSf17vg"><img src="assets/lancerium-demo.jpg" width="366" alt="Watch the Lancerium product video. The matching interface shows a project, a recommended freelancer, and their matching skills."></a>
-</p>
+[![Watch the Lancerium product demo on YouTube](assets/lancerium-demo.jpg)](https://youtu.be/8izlhSf17vg)
+
+### Lancerium
+
+Our team built a freelance marketplace that recommends matches from a CV or an AI interview. I built the React swipe cards and matching logic, contributed to the Express API and PostgreSQL models for real-time chat, and prototyped USDC escrow on Base. Editing deal terms resets both parties’ approvals.
 
 ### Laboria
 
@@ -29,13 +30,7 @@ I built a **Next.js workspace for freelance agreements** and the Solidity escrow
 
 Milestones support separate funding, optional freelancer bonds, and partial payouts. Both parties can approve a settlement, or an arbitrator can review private evidence and split the funds. Practice mode lets you try all three roles without a wallet.
 
-**[Watch a practice payout](assets/laboria-practice.gif)** · [Earlier escrow contracts](https://github.com/d3affy/laboria-escrow)
-
-### Lancerium
-
-Our team built a freelance marketplace that recommends matches from a CV or an AI interview. I built the React swipe cards and matching logic, contributed to the Express API and PostgreSQL models for real-time chat, and prototyped USDC escrow on Base. Editing deal terms resets both parties’ approvals.
-
-**[Watch the product video](https://youtu.be/8izlhSf17vg)**
+[Earlier escrow contracts](https://github.com/d3affy/laboria-escrow)
 
 ## 🏆 Hackathons
 
