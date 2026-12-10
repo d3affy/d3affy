@@ -32,6 +32,14 @@ Milestones support separate funding, optional freelancer bonds, and partial payo
 
 [Earlier escrow contracts](https://github.com/d3affy/laboria-escrow)
 
+### WhaleHunt
+
+I built WhaleHunt’s **React Flow editor and strategy compiler**. Traders can connect a Polymarket order book to a spread check and a position limit, then backtest the graph or simulate orders on live market data.
+
+The node library spans 162 types across 23 categories. Selecting an output shows which nodes can connect next. The editor checks AI-suggested edits against the compiler’s node definitions and highlights the input to fix when an order has an invalid size. I also built a Polygon indexer that turns Polymarket trades into datasets for replay.
+
+[Watch the hackathon presentation](https://youtu.be/RtH_y4Z72Jg) · [Explore the Rust replay simulator](https://github.com/d3affy/whalehunt-microstructure-simulator)
+
 ## 🏆 Hackathons
 
 - **Most Commercially Promising** · Lancerium, Pond Hackathon. [Award announcement](https://x.com/JoinPond/status/1955358461799305510)
@@ -47,8 +55,7 @@ Milestones support separate funding, optional freelancer bonds, and partial payo
 
 ## ⚙️ Other engineering work
 
-- **WhaleHunt** · I built a React strategy editor and a Polygon indexer that turns Polymarket trades into datasets for backtesting.
-- **Multi-signature treasury** · I implemented configurable approval thresholds in Solidity and tested duplicate confirmations, unauthorized signers, and attempts to execute a transfer twice.
+**Multi-signature treasury** · I implemented configurable approval thresholds in Solidity and tested duplicate confirmations, unauthorized signers, and attempts to execute a transfer twice.
 
 ## 🔒 Smart contract work under NDA
 
