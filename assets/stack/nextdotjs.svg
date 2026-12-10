@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="30" viewBox="0 0 88 30" role="img" aria-labelledby="name">
+  <title id="name">Next.js</title>
+  <!-- Logo: Simple Icons 16.40.0, CC0-1.0. -->
+  <style>
+    .surface { fill: #f3f5f8; stroke: #c8d1dc; }
+    .label { fill: #1d2938; }
+    .logo { fill: #172330; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #1d2632; stroke: #43536a; }
+      .label { fill: #eef3f8; }
+      .logo { fill: #f1f5fa; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="87" height="29" rx="7" />
+  <path class="logo" transform="translate(9 6) scale(.75)" d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z" />
+  <text class="label" x="34" y="19.6" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">Next.js</text>
+</svg>

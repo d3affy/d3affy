@@ -2,45 +2,61 @@
 
 **Full-stack developer**
 
-I build full-stack web applications and blockchain solutions, working across frontend, backend, and smart contract development. My main stack includes TypeScript, React, Next.js, Node.js, PostgreSQL, and Solidity.
+I build web interfaces and the APIs and databases behind them. I also write and test smart contracts for escrow, lending, and token rewards.
 
-## Lancerium
+<p>
+  <img src="assets/stack/typescript.svg" alt="TypeScript" height="28">
+  <img src="assets/stack/react.svg" alt="React" height="28">
+  <img src="assets/stack/nextdotjs.svg" alt="Next.js" height="28">
+  <img src="assets/stack/nodedotjs.svg" alt="Node.js" height="28">
+  <img src="assets/stack/postgresql.svg" alt="PostgreSQL" height="28">
+  <img src="assets/stack/solidity.svg" alt="Solidity" height="28">
+  <img src="assets/stack/rust.svg" alt="Rust" height="28">
+</p>
 
-Lancerium is a freelance marketplace I built with a team at the Pond hackathon. Freelancers can start with a CV or an AI interview. Clients and freelancers swipe through recommendations, and a mutual match opens a conversation about the job.
+[LinkedIn](https://www.linkedin.com/in/d3affy/) · [Telegram @d3affy](https://t.me/d3affy)
 
-I built the React swipe cards and matching logic, and worked on the Express API and PostgreSQL models behind the real-time chat. I also implemented the marketplace's original USDC escrow flow on Base.
+## 🚀 Featured projects
 
-Our team won **Most Commercially Promising** at the Pond hackathon. [Pond’s announcement ↗](https://x.com/JoinPond/status/1955358461799305510)
+<p>
+  <a href="assets/laboria-practice.gif"><img src="assets/laboria-milestones.webp" width="366" alt="Watch a Laboria practice payout. One milestone is paid and the second delivery is in review."></a>
+  <a href="https://youtu.be/8izlhSf17vg"><img src="assets/lancerium-demo.jpg" width="366" alt="Watch the Lancerium product video. The matching interface shows a project, a recommended freelancer, and their matching skills."></a>
+</p>
 
-[![Watch the Lancerium product demo on YouTube](assets/lancerium-demo.jpg)](https://youtu.be/8izlhSf17vg)
+### Laboria
 
-## Laboria
+I built a **Next.js workspace for freelance agreements** and the Solidity escrow contracts behind it on the **Base Sepolia testnet**. A Node.js indexer reconstructs each agreement’s timeline from confirmed events.
 
-I built a Next.js app and Solidity contracts for freelance agreements on the Base Sepolia testnet. Either party can invite the other by wallet address and set milestone budgets, deadlines, and an optional freelancer bond. The dashboard shows each person when it's their turn to fund a milestone, submit work, or review a delivery.
+Milestones support separate funding, optional freelancer bonds, and partial payouts. Both parties can approve a settlement, or an arbitrator can review private evidence and split the funds. Practice mode lets you try all three roles without a wallet.
 
-A Node.js indexer turns confirmed contract events into the agreement's activity history. Clients can make partial payments, and both parties can sign off on a settlement. If they disagree, the designated arbitrator can review private evidence and decide how to split the remaining payment and bond. A practice mode lets you try all three roles without a wallet.
+**[Watch a practice payout](assets/laboria-practice.gif)** · [Earlier escrow contracts](https://github.com/d3affy/laboria-escrow)
 
-## Public repositories
+### Lancerium
 
-| Project | Try it locally |
+Our team built a freelance marketplace that recommends matches from a CV or an AI interview. I built the React swipe cards and matching logic, contributed to the Express API and PostgreSQL models for real-time chat, and prototyped USDC escrow on Base. Editing deal terms resets both parties’ approvals.
+
+**[Watch the product video](https://youtu.be/8izlhSf17vg)**
+
+## 🏆 Hackathons
+
+- **Most Commercially Promising** · Lancerium, Pond Hackathon. [Award announcement](https://x.com/JoinPond/status/1955358461799305510)
+- **3rd place, Prediction Markets track** · WhaleHunt, Synth Hackathon. [Track results](https://x.com/SynthdataCo/status/2034679657803784695)
+
+## 📦 Public repositories
+
+| Repository | What it does |
 | --- | --- |
-| [BeforeHi](https://github.com/d3affy/conference-contacts-g2) · TypeScript | Explore a fictional conference in the Even G2 simulator, save a speaker's card, and draft a Telegram follow-up. [Try the demo ↗](https://github.com/d3affy/conference-contacts-g2#try-the-networking-demo) |
-| [Laboria Escrow](https://github.com/d3affy/laboria-escrow) · Solidity | Run the earlier ERC-20 escrow contracts in Foundry and trace a two-milestone agreement from deposit to payout. |
-| [WhaleHunt Microstructure Simulator](https://github.com/d3affy/whalehunt-microstructure-simulator) · Rust | Replay a three-share limit order and inspect the two trades that filled it. |
+| [**BeforeHi**](https://github.com/d3affy/conference-contacts-g2)<br><img src="assets/stack/typescript.svg" alt="TypeScript" height="19"> | Shares conference briefs and saved contacts between Even G2 glasses and a Telegram Mini App through a Fastify API and PostgreSQL worker. [Try the demo](https://github.com/d3affy/conference-contacts-g2#try-the-networking-demo) |
+| [**Laboria Escrow**](https://github.com/d3affy/laboria-escrow)<br><img src="assets/stack/solidity.svg" alt="Solidity" height="19"> | Earlier Laboria contracts. A factory creates an isolated ERC-20 escrow for each agreement, with partial payouts, refunds, and arbitration. |
+| [**WhaleHunt Simulator**](https://github.com/d3affy/whalehunt-microstructure-simulator)<br><img src="assets/stack/rust.svg" alt="Rust" height="19"> | Replays prediction-market trades and order books, models limit-order fills, and resumes from checkpoints. |
 
-## Other systems I've built
+## ⚙️ Other engineering work
 
-| Project | My work |
-| --- | --- |
-| **WhaleHunt** · Polymarket | I built a visual editor in React for connecting and testing trading rules, and a Polygon indexer that turns onchain trades into historical datasets for backtesting. The team placed **third in the Prediction Markets track** at the Synth hackathon. [Hackathon results ↗](https://x.com/SynthdataCo/status/2034679657803784695) |
-| **Multi-Signature Treasury** · Solidity | I built a treasury where the owners set how many confirmations a transfer needs. I tested what happens when an owner signs twice, an outsider tries to confirm, or an executed transfer is submitted again. |
+- **WhaleHunt** · I built a React strategy editor and a Polygon indexer that turns Polymarket trades into datasets for backtesting.
+- **Multi-signature treasury** · I implemented configurable approval thresholds in Solidity and tested duplicate confirmations, unauthorized signers, and attempts to execute a transfer twice.
 
-## Smart contract work under NDA
+## 🔒 Smart contract work under NDA
 
-### DeFi lending protocol
+**DeFi lending protocol.** I implemented collateral and debt accounting, health-factor checks, and liquidations. I checked Chainlink price feeds for stale data and decimal mismatches, then verified post-liquidation balances in Foundry.
 
-I implemented collateral and debt accounting, health-factor checks, and liquidations. I integrated Chainlink price feeds, including stale-price and decimal checks, and used Foundry to verify how a liquidation changes the borrower's debt and collateral.
-
-### Token vault & rewards platform
-
-I implemented reward-per-share accounting so an ERC-20 vault could calculate each depositor's claim without looping over every account. I tested rounding and failed transfers in Hardhat and connected contract events to a TypeScript service for transaction tracking.
+**Token vault & rewards platform.** I implemented reward-per-share accounting so an ERC-20 vault can calculate claims without looping over depositors. I tested rounding and failed transfers in Hardhat and connected contract events to a TypeScript transaction tracker.
