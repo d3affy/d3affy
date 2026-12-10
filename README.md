@@ -14,7 +14,7 @@ I build web interfaces and the APIs and databases behind them. I also write and 
   <img src="assets/stack/rust.svg" alt="Rust" height="28">
 </p>
 
-[Portfolio](https://portfolio-website-psi-opal-67.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/d3affy/) · [Telegram](https://t.me/d3affy)
+[Portfolio](https://markhusiev.de) · [LinkedIn](https://www.linkedin.com/in/d3affy/) · [Telegram](https://t.me/d3affy)
 
 ## 🚀 Featured projects
 
