@@ -50,7 +50,9 @@ The node library spans 162 types across 23 categories. Selecting an output shows
 | Repository | What it does |
 | --- | --- |
 | [**BeforeHi**](https://github.com/d3affy/conference-contacts-g2)<br><img src="assets/stack/typescript.svg" alt="TypeScript" height="19"> | Shares conference briefs and saved contacts between Even G2 glasses and a Telegram Mini App through a Fastify API and PostgreSQL worker. [Try the demo](https://github.com/d3affy/conference-contacts-g2#try-the-networking-demo) |
+| [**Laboria**](https://github.com/d3affy/laboria-escrow)<br><img src="assets/stack/solidity.svg" alt="Solidity" height="19"> | Clients and freelancers fund milestones and settle payments on Base Sepolia through a Next.js workspace. [Try it locally without a wallet](https://github.com/d3affy/laboria-escrow#try-a-deal-without-a-wallet) |
 | [**WhaleHunt Simulator**](https://github.com/d3affy/whalehunt-microstructure-simulator)<br><img src="assets/stack/rust.svg" alt="Rust" height="19"> | Replays prediction-market trades and order books, models limit-order fills, and resumes from checkpoints. |
+| [**Profile README**](https://github.com/d3affy/d3affy) | The Markdown and artwork for this GitHub profile. |
 
 ## ⚙️ Other engineering work
 
