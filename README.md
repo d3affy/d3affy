@@ -10,18 +10,24 @@ I also write Solidity contracts for milestone payments, lending, and token rewar
 
 Lancerium is a freelance marketplace I built with a team at the Pond hackathon. Freelancers can start with a CV or an AI interview. Clients and freelancers swipe through recommendations, and a mutual match opens a conversation about the job.
 
-I built the React swipe cards and matching logic, and worked on the Express API and PostgreSQL models behind the real-time chat. I also implemented the USDC escrow flows on Base so clients can fund milestones separately, release payment for accepted work, or dispute a single milestone.
+I built the React swipe cards and matching logic, and worked on the Express API and PostgreSQL models behind the real-time chat. I also implemented the marketplace's original USDC escrow flow on Base.
 
 Our team won **Most Commercially Promising** at the Pond hackathon. [Pond’s announcement ↗](https://x.com/JoinPond/status/1955358461799305510)
 
 [![Watch the Lancerium product demo on YouTube](assets/lancerium-demo.jpg)](https://youtu.be/8izlhSf17vg)
+
+## Laboria
+
+I built a Next.js app and Solidity contracts for freelance agreements on the Base Sepolia testnet. Either party can invite the other by wallet address and set milestone budgets, deadlines, and an optional freelancer bond. The dashboard shows each person when it's their turn to fund a milestone, submit work, or review a delivery.
+
+A Node.js indexer turns confirmed contract events into the agreement's activity history. Clients can make partial payments, and both parties can sign off on a settlement. If they disagree, the designated arbitrator can review private evidence and decide how to split the remaining payment and bond. A practice mode lets you try all three roles without a wallet.
 
 ## Public repositories
 
 | Project | Try it locally |
 | --- | --- |
 | [BeforeHi](https://github.com/d3affy/conference-contacts-g2) · TypeScript | Explore a fictional conference in the Even G2 simulator, save a speaker's card, and draft a Telegram follow-up. |
-| [Laboria Escrow](https://github.com/d3affy/laboria-escrow) · Solidity | Trace a two-milestone freelance agreement in Foundry, from the client's deposit to the freelancer's payout. |
+| [Laboria Escrow](https://github.com/d3affy/laboria-escrow) · Solidity | Run the earlier ERC-20 escrow contracts in Foundry and trace a two-milestone agreement from deposit to payout. |
 | [WhaleHunt Microstructure Simulator](https://github.com/d3affy/whalehunt-microstructure-simulator) · Rust | Replay a three-share limit order and inspect the two trades that filled it. |
 
 ## Other systems I've built
