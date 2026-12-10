@@ -26,11 +26,11 @@ Our team built a freelance marketplace that recommends matches from a CV or an A
 
 ### Laboria
 
-I built a **Next.js workspace for freelance agreements** and the Solidity escrow contracts behind it on the **Base Sepolia testnet**. A Node.js indexer reconstructs each agreement’s timeline from confirmed events.
+I built a **Next.js workspace for freelance agreements** and the **Solidity escrow contracts** that hold milestone payments on the Base Sepolia testnet. A Node.js indexer reads contract events into SQLite so the client and freelancer can follow each agreement from invitation to payout.
 
-Milestones support separate funding, optional freelancer bonds, and partial payouts. Both parties can approve a settlement, or an arbitrator can review private evidence and split the funds. Practice mode lets you try all three roles without a wallet.
+A client can fund milestones separately and release partial payments. Each milestone can include a freelancer bond. If a delivery is disputed, the parties can agree on a split or ask an arbitrator to review private evidence and decide. The wallet-free practice mode lets you try all three roles.
 
-[Earlier escrow contracts](https://github.com/d3affy/laboria-escrow)
+[Source code and local setup](https://github.com/d3affy/laboria-escrow)
 
 ### WhaleHunt
 
@@ -50,7 +50,6 @@ The node library spans 162 types across 23 categories. Selecting an output shows
 | Repository | What it does |
 | --- | --- |
 | [**BeforeHi**](https://github.com/d3affy/conference-contacts-g2)<br><img src="assets/stack/typescript.svg" alt="TypeScript" height="19"> | Shares conference briefs and saved contacts between Even G2 glasses and a Telegram Mini App through a Fastify API and PostgreSQL worker. [Try the demo](https://github.com/d3affy/conference-contacts-g2#try-the-networking-demo) |
-| [**Laboria Escrow**](https://github.com/d3affy/laboria-escrow)<br><img src="assets/stack/solidity.svg" alt="Solidity" height="19"> | Earlier Laboria contracts. A factory creates an isolated ERC-20 escrow for each agreement, with partial payouts, refunds, and arbitration. |
 | [**WhaleHunt Simulator**](https://github.com/d3affy/whalehunt-microstructure-simulator)<br><img src="assets/stack/rust.svg" alt="Rust" height="19"> | Replays prediction-market trades and order books, models limit-order fills, and resumes from checkpoints. |
 
 ## ⚙️ Other engineering work
