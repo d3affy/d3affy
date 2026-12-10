@@ -18,11 +18,11 @@ I build web interfaces and the APIs and databases behind them. I also write and 
 
 ## 🚀 Featured projects
 
-[![Watch the Lancerium product demo on YouTube](assets/lancerium-demo.jpg)](https://youtu.be/8izlhSf17vg)
-
 ### Lancerium
 
 Our team built a freelance marketplace that recommends matches from a CV or an AI interview. I built the React swipe cards and matching logic, contributed to the Express API and PostgreSQL models for real-time chat, and prototyped USDC escrow on Base. Editing deal terms resets both parties’ approvals.
+
+[![Watch the Lancerium product demo on YouTube](assets/lancerium-demo.jpg)](https://youtu.be/8izlhSf17vg)
 
 ### Laboria
 
