@@ -2,9 +2,7 @@
 
 **Full-stack developer**
 
-I build web apps in TypeScript, from React and Next.js interfaces to Node.js APIs backed by PostgreSQL.
-
-I also write Solidity contracts for milestone payments, lending, and token rewards. I test them with Foundry and Hardhat.
+I build full-stack web applications and blockchain solutions, working across frontend, backend, and smart contract development. My main stack includes TypeScript, React, Next.js, Node.js, PostgreSQL, and Solidity.
 
 ## Lancerium
 
